@@ -1,0 +1,6 @@
+psutil>=5.9.0
+requests>=2.31.0
+reportlab>=4.0.0
+matplotlib>=3.7.0
+tqdm>=4.66.0
+speedtest-cli>=2.1.3
